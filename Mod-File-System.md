@@ -26,6 +26,29 @@ would be converted to
 
 `[prefix B][postfix 3]`
 
+As an example, this is how the current modinstallerinfo.h3vrmi dependencies are written:
+
+```json
+  "Dependencies": [
+    "https://raw.githubusercontent.com/Frityet/H3VRModInstaller/master/src/Backend/JSON/Database/",
+    "charactermods.json",
+    "codemods.json",
+    "dependencies.json",
+    "customitems.json",
+    "mapmods.json"
+  ]
+```
+
+thus being read as
+
+```
+https://raw.githubusercontent.com/Frityet/H3VRModInstaller/master/src/Backend/JSON/Database/charactermods.json
+https://raw.githubusercontent.com/Frityet/H3VRModInstaller/master/src/Backend/JSON/Database/codemods.json
+https://raw.githubusercontent.com/Frityet/H3VRModInstaller/master/src/Backend/JSON/Database/dependencies.json
+https://raw.githubusercontent.com/Frityet/H3VRModInstaller/master/src/Backend/JSON/Database/customitems.json
+https://raw.githubusercontent.com/Frityet/H3VRModInstaller/master/src/Backend/JSON/Database/mapmods.json
+```
+
 This keeps things flexible and short.
 
 # Modfiles
