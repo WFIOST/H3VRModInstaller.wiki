@@ -1,4 +1,4 @@
-(NOTE: This applies only to an unreleased-as-of-yet version of H3VRMI)
+(NOTE: This applies only to an unreleased-as-of-yet version of H3VRMI. The current version, v1.0.2, can only replace the Database location.)
 
 While H3VRMI is first and foremost designed for H3VR and is only expected to be used for H3VR, ModInstaller has enough leeway to be used for other videogames using a system called MICoverride.
 
