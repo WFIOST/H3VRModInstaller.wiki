@@ -79,9 +79,9 @@ Modfiles are the heart of the modinstaller. They are formatted as follows:
 
 (The description here has been replaced with a placeholder because the description is very long.)
 
-Most of these are hopefully self-explanatory.
+Most of these are (hopefully) self-explanatory.
 
-`Arguments` and `DelInfo` is a bit more complicated.
+`Arguments`, `DelInfo` and `Path` is a bit more complicated.
 
 `DelInfo` is a list of files to delete to disable the mod. In this case, `BepInEx/plugins/CursedDlls` tells ModInstaller to delete the folder selected. In the case where you want to delete multiple files, it can be done so with a `?` separating the two files. As an example: `BepInEx/plugins/CursedDlls?BepInEx/plugins/Meatyceiver2.dll`. This will delete both the file and directory specified. There's also a specific control to prevent a null delinfo, an empty delinfo (`""`), and a delinfo argument containing nothing (`"??"`).
 
@@ -94,3 +94,13 @@ Most of these are hopefully self-explanatory.
 `addFolder?[directory to make]` EX: `addFolder?BepInEx/ExampleFolder`
 
 These can be strung together with a `?` if need be: `unzipToDir?VirtualObjects/?moveToFolder?BetterHands.deli?Mods/?BetterHands.deli`
+
+Paths can be started from either the root Game Directory, or the root of the folder H3VRMI is in. This is necessary, as mods are downloaded to H3VRMI's root folder first, then must be manipulated into the game directory.
+
+It will first try and find the specified file in H3VRMI root folder, then the game directory, then tries to find a folder in the H3VRMI root folder, then the game directory.
+
+`Path` is used to denote the path to the item to install, however to keep it compatible with older versions it has an odd quirk to it which is slated for removal sometime soon.
+
+The path that is downloaded from is _not_ `Path`, but `Path` + `RawName`. This is why the `Path` in this case is `https://github.com/drummerdude2003/CursedDlls.BepinEx/releases/download/v1.3/` and not `https://github.com/drummerdude2003/CursedDlls.BepinEx/releases/download/v1.3/**CursedDlls.BepInEx_v1.3.zip**`.
+
+Currently, as the only two download locations used are BoneTome which doesn't affect the download link and GitHub, it isn't a problem now, however can be a problem down the line.
