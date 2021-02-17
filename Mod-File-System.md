@@ -65,7 +65,7 @@ Modfiles are the heart of the modinstaller. They are formatted as follows:
     "drummerdude2003"
   ],
   "Version": "1.3",
-  "Description": "line1 /n line2 /n line3",
+  "Description": "line1 \n line2 \n line3",
   "Path": "https://github.com/drummerdude2003/CursedDlls.BepinEx/releases/download/v1.3/",
   "Website": "https://github.com/drummerdude2003/CursedDlls.BepinEx",
   "Arguments": "unzipToDir?",
