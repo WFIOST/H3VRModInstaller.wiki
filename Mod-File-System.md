@@ -1,10 +1,10 @@
 # ModLists
 
-ModLists contain two things: an array of modfiles, and a user-end name to it. Under the hood, it is only considered by its name, minus the file type, so 'charactermods.json' is known as 'charactermods', while the user-end name is what is shown to the user.
+ModLists contain three things: an array of modfiles, a modlistid, and a user-end name to it, written as `modlistname`, `modlistid`, and `modlist`. Under the hood, it is only considered by its name, minus the file type, so 'charactermods.json' is known as 'charactermods', while the user-end name is what is shown to the user.
 
 # modinstallerinfo.h3vrmi
 
-this is a specific modfile that keeps track of the current version, the website to h3vrmodinstaller, and the modlists, which are stored under 'dependencies'.
+this is a specific modlist with a singular modfile that keeps track of the current version, the website to h3vrmodinstaller, and the modlists, which are stored under 'dependencies'.
 
 To shorten down on length, the modlist locations are written as a list of "postfixes" that are combined with the closest prefix above it. So, in the example
 
