@@ -21,7 +21,7 @@ Here is an example of a MICoverride.json:
 
 The database location is, of course, meant to provide all the available mods to a game, and the game folder and ACF location are to locate and find a game.
 
-A database is recommended to be made using GitHub. As an example, [here's the database info for H3VRMI.](https://github.com/WFIOST/H3VR-Mod-Installer-Database/tree/main/Database). To understand how a database works, i recommend you read [the mod file system wiki page.](https://github.com/Frityet/H3VRModInstaller/wiki/Mod-File-System)
+A database is recommended to be made using GitHub. As an example, [here's the database info for H3VRMI.](https://github.com/WFIOST/H3VR-Mod-Installer-Database/tree/main/Database) To understand how a database works, i recommend you read [the mod file system wiki page.](https://github.com/Frityet/H3VRModInstaller/wiki/Mod-File-System)
 
 The RootFolderName is the foldername of the game in the steam files. In this case, H3VR.
 
