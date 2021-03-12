@@ -81,7 +81,8 @@ Modfiles are the heart of the modinstaller. They are formatted as follows:
   "SingularModData": {
   "OccupiesID": [ "id1", "id2"],
   "OccupiesName": [ "idname1", "idname2" ]
-  }
+  },
+  "HideMod": false
 }
 ```
 
@@ -100,6 +101,8 @@ The name that is displayed to the end user.
 This is the name of the file that is downloaded- in this case, `CursedDlls.BepInEx_v1.3.zip`.
 
 ### FileSizeMB
+
+_Not needed to function._
 
 While many sites give you how many MBs are left to download, some sites do not. In the latter case, ModInstaller will default to simply showing the amount of MBs downloaded, however this allows you to set the file size manually.
 
@@ -149,6 +152,8 @@ It will first try and find the specified file in H3VRMI root folder, then the ga
 
 ### DelInfoArray
 
+_Not needed to function, but HIGHLY recommended._
+
 `DelInfoArray` is an array of files to delete to disable or delete the mod. In this case, `BepInEx/plugins/CursedDlls` tells ModInstaller to delete the folder selected. As it is an array, to add an extra file simply add another item to the array. As an example:
 
 `"DelInfoArray": [ "BepInEx/plugins/CursedDlls", "BepInEx/plugins/Meatyceiver2.dll" ]`
@@ -165,4 +170,33 @@ This will delete both the file and directory specified. There's also a specific 
 
 It is not recommended to use DelInfo.
 
+### Dependencies
+
+`Dependencies` are a simple array of modids that this mod relies on. If these mods are missing, ModInstaller will install them with the mod.
+
+### ImgLoc
+
+_Not needed to function._
+
+A location for an image to display. It's not recommended to use in some situations, as it takes up space the description would've used.
+
+### IncompatableMods
+
+_Not needed to function._
+
+IncompatableMods, or more often referred to as "Direct Incompatability", is where you set a modid that the mod *specifically* is incompatible with in an array.
+
+### Singular Mod Data
+
+_Not needed to function._
+
+Singular Mods Data is what we refer to as "Singular Incompatability", is where only one mod can be enabled at a time. As an example, two skins mods for the same weapon cannot be enabled at the same time.
+
+The Occupies ID field is what is compared against each other, while the Occupies Name is what is displayed to the end user.
+
+### HideMod
+
+_Not needed to function._
+
+Hides the mod from being displayed in downloadable mods.
 
